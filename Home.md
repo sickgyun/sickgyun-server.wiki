@@ -1,1 +1,1 @@
-Welcome to the sickgyun-server wiki!
+부산소마고 학생들의 식견을 넓히는 서비스 식견입니다!
