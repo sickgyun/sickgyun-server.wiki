@@ -7,3 +7,4 @@
 
 ## backend
 - [백엔드 기술 스택](https://github.com/sickgyun/sickgyun-server/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+  - [JAVA 21](https://github.com/sickgyun/sickgyun-server/wiki/Java-21-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
